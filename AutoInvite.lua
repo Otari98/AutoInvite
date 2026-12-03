@@ -2,7 +2,7 @@ AutoInviteOptions = {};
 local Realm;
 local Player;
 local version = "0.5";
-local default_invite = "invite";
+local default_invite = "+";
 
 function AutoInvite_OnLoad()
 	this:RegisterEvent("CHAT_MSG_WHISPER");
@@ -25,7 +25,7 @@ function AutoInvite_InitializeSetup()
 	if(AutoInviteOptions[Realm][Player] == nil) then AutoInviteOptions[Realm][Player] = {} end;
 	if(AutoInviteOptions[Realm][Player]["Invite"] == nil) then AutoInviteOptions[Realm][Player]["Invite"] = default_invite end;
 	if(AutoInviteOptions[Realm][Player]["Status"] == nil) then AutoInviteOptions[Realm][Player]["Status"] = "On" end;
-	if(AutoInviteOptions[Realm][Player]["Type"] == nil) then AutoInviteOptions[Realm][Player]["Type"] = "Party" end;
+	if(AutoInviteOptions[Realm][Player]["Type"] == nil) then AutoInviteOptions[Realm][Player]["Type"] = "Raid" end;
 end
 
 function AutoInvite_OnEvent(event)
